@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# node stuff (if any)
+node_modules/
+
+# logs
+*.log
+
+# OS files
+.DS_Store
